@@ -27,6 +27,11 @@ Plugins for Claude Code, in a repository that is also their marketplace (`mhrstm
 - Bump `version` in a plugin's `plugin.json` with every change users should get. Claude Code updates an installed plugin only when its version changes.
 - Release every version bump once it's pushed: a signed tag `<plugin>-v<version>` on that commit, and a GitHub release titled `<plugin> <version>` whose notes say what changed and what users must do. The plugins share the repository's one "Latest" badge, which goes to the newest release.
 
+## playwright-headless
+
+- Only a manifest: an `mcpServers` entry that runs a pinned `@playwright/mcp` with `pnpm dlx`, not `bunx`: the server is a Node program, so Bun would only add a second requirement next to Node. The version appears in the manifest, in the README's browser install command and in CI's; change all three together, and check that the browser it expects is the one `install-browser chromium` installs.
+- Its integration test runs the server the manifest names against a page it serves locally, so it needs the browser installed.
+
 ## typescript-lsp
 
 - A copy of Anthropic's official `typescript-lsp` config with `initializationOptions.tsserver.useSyntaxServer` set to `never`. Keep its command and file types in step with the official plugin.

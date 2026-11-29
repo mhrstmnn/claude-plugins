@@ -1,0 +1,29 @@
+{
+  "name": "playwright-headless",
+  "version": "0.1.0",
+  "description": "Headless browser for Claude: Microsoft's Playwright MCP, pinned, in a fresh in-memory profile per session, with its output kept out of the project",
+  "author": {
+    "name": "Michael Horstmann"
+  },
+  "homepage": "https://github.com/mhrstmnn/claude-plugins/tree/main/plugins/playwright-headless",
+  "repository": "https://github.com/mhrstmnn/claude-plugins",
+  "license": "MIT",
+  "keywords": ["playwright", "browser", "headless", "mcp", "testing"],
+  "mcpServers": {
+    "playwright": {
+      "command": "pnpm",
+      "args": [
+        "dlx",
+        "@playwright/mcp@0.0.86",
+        "--headless",
+        "--browser",
+        "chromium",
+        "--isolated",
+        "--output-dir",
+        "${CLAUDE_PLUGIN_DATA}/output",
+        "--output-max-size",
+        "104857600"
+      ]
+    }
+  }
+}

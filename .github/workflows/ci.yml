@@ -21,4 +21,6 @@ jobs:
       - run: pnpm test
       # typescript-lsp runs the server from PATH, as users install it.
       - run: npm install -g typescript-language-server typescript@6
+      # playwright-headless runs its server with pnpm dlx and needs the browser installed, as users do.
+      - run: pnpm dlx @playwright/mcp@0.0.86 install-browser chromium --no-shell --with-deps
       - run: pnpm run test:integration

@@ -6,6 +6,12 @@
   "description": "Michael Horstmann's plugins for Claude Code",
   "plugins": [
     {
+      "name": "playwright-headless",
+      "source": "./plugins/playwright-headless",
+      "description": "Headless browser for Claude: Microsoft's Playwright MCP, pinned, in a fresh in-memory profile per session, with its output kept out of the project",
+      "category": "development"
+    },
+    {
       "name": "typescript-lsp",
       "source": "./plugins/typescript-lsp",
       "description": "TypeScript and JavaScript language server for code intelligence, as the official typescript-lsp, with types in the first answers after a file opens",
