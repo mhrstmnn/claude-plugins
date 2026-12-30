@@ -1,6 +1,6 @@
 {
   "name": "vue-lsp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Vue language server for code intelligence in .vue files, next to typescript-lsp: typescript-language-server with Vue's TypeScript plugin",
   "author": {
     "name": "Michael Horstmann"
