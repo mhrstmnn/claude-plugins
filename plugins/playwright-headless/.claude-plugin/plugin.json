@@ -1,6 +1,6 @@
 {
   "name": "playwright-headless",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Headless browser for Claude: Microsoft's Playwright MCP, pinned, in a fresh in-memory profile per session, with its output kept out of the project",
   "author": {
     "name": "Michael Horstmann"
@@ -14,7 +14,7 @@
       "command": "pnpm",
       "args": [
         "dlx",
-        "@playwright/mcp@0.0.86",
+        "@playwright/mcp@0.0.88",
         "--headless",
         "--browser",
         "chromium",

@@ -30,7 +30,7 @@ Requirements:
 - The Chromium build the pinned Playwright expects. Install it once, and again after a plugin update that changes the version, with the command from the server's `args` in `.claude-plugin/plugin.json`:
 
   ```sh
-  pnpm dlx @playwright/mcp@0.0.86 install-browser chromium --no-shell
+  pnpm dlx @playwright/mcp@0.0.88 install-browser chromium --no-shell
   ```
 
   Without it, the browser tools fail and name the command to run. On Linux, add `--with-deps` to install the libraries Chromium needs.
